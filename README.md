@@ -1,7 +1,6 @@
 # SynMDiff
 
-Official implementation of **Synchronous Multi-view Neural Diffusion
-(SynMDiff)**, accepted by ACM Multimedia 2026.
+Official implementation of **Synchronous Multi-view Neural Diffusion**, accepted by ACM Multimedia 2026.
 
 
 ## Requirements

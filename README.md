@@ -3,8 +3,6 @@
 Official implementation of **Synchronous Multi-view Neural Diffusion
 (SynMDiff)**, accepted by ACM Multimedia 2026.
 
-The paper has not been published yet. More details, complete experimental
-instructions, and citation information will be added after publication.
 
 ## Requirements
 

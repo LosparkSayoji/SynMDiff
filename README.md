@@ -1,6 +1,6 @@
 # SynMDiff
 
-Official implementation of **Synchronous Multi-view Neural Diffusion**, accepted by ACM Multimedia 2026.
+Official implementation of **[Synchronous Multi-view Neural Diffusion](https://dl.acm.org/doi/10.1145/3767308.3835714)**, published in the proceedings of ACM Multimedia 2026 (MM '26).
 
 
 ## Requirements
@@ -36,8 +36,12 @@ Add `--no-cuda` to run on CPU.
 
 ## Citation
 
-Citation information will be updated after the paper is officially published.
-
-## License
-
-This project is released under the MIT License.
+```bibtex
+@inproceedings{shi2026synmdiff,
+  author    = {Shi, Yongquan and Huang, Weijun and Pi, Yueyang and Zhao, Wendi and Shi, Yiqing and Wang, Shiping},
+  title     = {Synchronous Multi-view Neural Diffusion},
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  year      = {2026},
+  pages     = {8896--8905},
+}
+```

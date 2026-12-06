@@ -3,12 +3,9 @@
 </h1>
 
 <p align="center">
-  <a href="https://dl.acm.org/doi/10.1145/3767308.3835714">
-    <img src="https://img.shields.io/badge/Paper-ACM_Multimedia_2026-blue.svg" alt="Paper">
-  </a>
-  <a href="https://arxiv.org/abs/2609.39019">
-    <img src="https://img.shields.io/badge/arXiv-2609.39019-b31b1b.svg" alt="arXiv: 2609.39019">
-  </a>
+  <a href="https://dl.acm.org/doi/10.1145/3767308.3835714"><img src="https://img.shields.io/badge/Paper-ACM_Multimedia_2026-blue.svg" alt="Paper"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://arxiv.org/abs/2609.39019"><img src="https://img.shields.io/badge/arXiv-2609.39019-b31b1b.svg" alt="arXiv: 2609.39019"></a>
 </p>
 
 This is the official PyTorch implementation of **"Synchronous Multi-view Neural Diffusion"**, published in the proceedings of *ACM Multimedia 2026 (MM '26)*.

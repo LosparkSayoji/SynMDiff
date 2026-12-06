@@ -3,11 +3,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://doi.org/10.1145/3767308.3835714">
+  <a href="https://dl.acm.org/doi/10.1145/3767308.3835714">
     <img src="https://img.shields.io/badge/Paper-ACM_Multimedia_2026-blue.svg" alt="Paper">
-  </a>
-  <a href="https://doi.org/10.1145/3767308.3835714">
-    <img src="https://img.shields.io/badge/DOI-10.1145%2F3767308.3835714-green.svg" alt="DOI">
   </a>
 </p>
 

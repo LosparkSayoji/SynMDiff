@@ -1,7 +1,19 @@
-# SynMDiff
+<h1 align="center">
+  Synchronous Multi-view Neural Diffusion
+</h1>
 
-Official implementation of **[Synchronous Multi-view Neural Diffusion](https://dl.acm.org/doi/10.1145/3767308.3835714)**, published in the proceedings of ACM Multimedia 2026 (MM '26).
+<p align="center">
+  <a href="https://doi.org/10.1145/3767308.3835714">
+    <img src="https://img.shields.io/badge/Paper-ACM_Multimedia_2026-blue.svg" alt="Paper">
+  </a>
+  <a href="https://doi.org/10.1145/3767308.3835714">
+    <img src="https://img.shields.io/badge/DOI-10.1145%2F3767308.3835714-green.svg" alt="DOI">
+  </a>
+</p>
 
+This is the official PyTorch implementation of **"Synchronous Multi-view Neural Diffusion"**, published in the proceedings of *ACM Multimedia 2026 (MM '26)*.
+
+---
 
 ## Requirements
 
